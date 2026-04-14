@@ -1,0 +1,14 @@
+Key Insights :
+Most users spend a significant portion of their income on Rent and Food, making them the highest expense categories.
+A large number of users have low savings, as their total expenses are close to their monthly income.
+Shopping and Entertainment expenses contribute to unnecessary spending and reduce overall savings.
+Several users are identified as High Spenders, indicating a higher risk of poor financial management.
+Monthly expense trends show fluctuations over time, indicating changes in spending behavior across months.
+There is a clear variation in spending patterns among users, where some manage expenses efficiently while others overspend.
+Rent remains the dominant fixed expense, while Food is the most common variable expense.
+A few users show very low or negative savings, indicating that their expenses exceed their income.
+
+Recommendations: 
+Users should reduce non-essential expenses like shopping and entertainment to improve savings.
+Maintaining a monthly budget plan can help control spending.
+Tracking expenses regularly can help identify high spending patterns early.
